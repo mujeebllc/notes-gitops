@@ -7,3 +7,6 @@ resources:
   - frontend.yaml
   - database.yaml
   - configMap.yaml
+  - database-external-secret.yaml
+  - ghcr-external-secret.yaml
+  - vault-store.yaml
